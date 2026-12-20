@@ -1,0 +1,40 @@
+# Démo en ligne : docker compose up -d --build
+# Le site écoute sur PORT_WEB (127.0.0.1:8090 par défaut), à placer derrière le reverse proxy HTTPS.
+name: culture-calendar
+
+x-journaux: &journaux
+  logging:
+    driver: json-file
+    options:
+      max-size: 1m
+      max-file: "3"
+
+services:
+  mise-a-jour:
+    build:
+      context: .
+      target: mise-a-jour
+    image: culture-calendar-mise-a-jour
+    restart: unless-stopped
+    volumes:
+      - jour:/srv/jour
+      - cache:/app/pipeline/cache
+    <<: *journaux
+
+  web:
+    build:
+      context: .
+      target: web
+    image: culture-calendar-web
+    restart: unless-stopped
+    depends_on:
+      - mise-a-jour
+    ports:
+      - "${PORT_WEB:-127.0.0.1:8090}:8080"
+    volumes:
+      - jour:/srv/jour:ro
+    <<: *journaux
+
+volumes:
+  jour:
+  cache:

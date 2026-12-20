@@ -1,0 +1,5 @@
+serie,jours,ecart_variables_max,ecart_proba_max,decisions_differentes,regles_differentes,autonomies_differentes
+bouake_mais,460,1.1920928955078125e-07,4.9927366666702166e-05,0,0,0
+bouake_riz,175,1.9073486328125e-06,4.978730000002041e-05,0,0,0
+korhogo_mais,250,3.814697265625e-06,4.999876666644809e-05,0,0,0
+korhogo_riz,170,3.814697265625e-06,4.923646666676884e-05,0,0,0

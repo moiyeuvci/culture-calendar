@@ -1,0 +1,4 @@
+# Mise à jour quotidienne (pipeline/mise_a_jour.py)
+numpy
+requests
+h5py

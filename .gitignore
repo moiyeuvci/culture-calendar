@@ -1,0 +1,12 @@
+# Fichiers produits chaque jour ou en local
+pipeline/cache/
+pipeline/controles/cache/
+site/donnees/aujourdhui.json
+site/donnees/aujourdhui.js
+site/donnees/aujourdhui_essai.json
+site/donnees/aujourdhui_essai.js
+captures/
+__pycache__/
+.venv/
+.env
+.ruff_cache/

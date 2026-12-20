@@ -1,0 +1,11 @@
+.git
+.venv
+.ruff_cache
+**/__pycache__
+captures
+pipeline/cache
+pipeline/controles
+site/donnees/aujourdhui*
+docker-compose.yml
+README.md
+.env

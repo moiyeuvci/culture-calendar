@@ -1,0 +1,16 @@
+site,culture,comparaison,jours,ecart_moyen_proba,ecart_max_proba,decisions_differentes,semer_memoire,semer_remplacement,regles_differentes,ecart_moyen_autonomie_jours
+Bouaké,mais,remplacement,92,0.0306,0.2046,4,3,5,2,0.6
+Bouaké,mais,pluie_seule,92,0.0275,0.2015,3,3,4,2,0.5
+Bouaké,mais,etat_seul,92,0.011,0.0494,2,3,3,0,0.1
+Bouaké,riz,remplacement,35,0.0356,0.1965,1,9,10,2,0.4
+Bouaké,riz,pluie_seule,35,0.0324,0.1865,1,9,10,2,0.0
+Bouaké,riz,etat_seul,35,0.0056,0.0197,0,9,9,0,0.4
+Korhogo,mais,remplacement,50,0.0237,0.0874,1,10,9,3,1.7
+Korhogo,mais,pluie_seule,50,0.0237,0.0934,2,10,8,3,0.5
+Korhogo,mais,etat_seul,50,0.0205,0.0752,0,10,10,0,1.4
+Korhogo,riz,remplacement,34,0.0281,0.1273,1,14,13,0,1.6
+Korhogo,riz,pluie_seule,34,0.0271,0.1475,1,14,13,0,0.1
+Korhogo,riz,etat_seul,34,0.0155,0.0538,0,14,14,0,1.3
+deux sites,toutes,remplacement,211,0.0294,0.2046,7,36,37,7,1.0
+deux sites,toutes,pluie_seule,211,0.0273,0.2015,7,36,35,7,0.4
+deux sites,toutes,etat_seul,211,0.0131,0.0752,2,36,36,0,0.6
