@@ -237,7 +237,7 @@
     document.querySelector('.barres-pluie').hidden = false;
     var s = AUJ.series[cle()], J = parse(AUJ.jour);
     var t = AUJ.calcule_le.slice(11, 16).replace(':', '\u202Fh\u202F');
-    $('a-maj').innerHTML = '<strong>' + majuscule(dLongue(J)) + '</strong><span>Mis à jour chaque jour vers 11&nbsp;h. Dernier calcul : ' + dCourte(parse(AUJ.calcule_le.slice(0, 10))) + ', ' + t + ' (heure d\'Abidjan).</span>';
+    $('a-maj').innerHTML = '<strong>' + majuscule(dLongue(J)) + '</strong><span>Conseil pour 6&nbsp;h du matin, publié vers 11&nbsp;h, quand la pluie de la veille est disponible. Dernier calcul : ' + dCourte(parse(AUJ.calcule_le.slice(0, 10))) + ', ' + t + ' (heure d\'Abidjan).</span>';
     $('a-essai').hidden = !AUJ.essai;
     if (AUJ.essai) $('a-essai').textContent = 'Rejeu de test du ' + dCourte(J) + ' ' + J.getFullYear() + ', avec les sources de remplacement.';
     var auj = new Date();
